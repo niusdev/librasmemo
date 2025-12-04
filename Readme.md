@@ -1,5 +1,5 @@
 # Ideia: 
-surgiu ao notarmos que sempre pediamos para a professora relembrar os sinais "Professora, qual o sinal para tal palavra"?
+Surgiu ao notarmos que sempre pedíamos para a professora relembrar os sinais "Professora, qual o sinal para tal palavra"?
 Com isso, decidimos criar o librasmemo que tem como objetivo fixar os sinais de libras e exercitar a memória.
 
 # Quem pode usar?
