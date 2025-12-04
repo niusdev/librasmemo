@@ -1,0 +1,12 @@
+.placar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #ffe0b2;
+  padding: 0.5rem 1.5rem;
+  border-radius: 8px;
+  border: 2px solid var(--color-secondary-vibrant);
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+  color: var(--color-text-dark);
+}

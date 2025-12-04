@@ -1,0 +1,41 @@
+.button-base {
+  padding: 10px 40px;
+  border-radius: 50px;
+  border: none;
+  cursor: pointer;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: bold;
+  font-family: Quicksand;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1) inset 0 1px 0
+    rgba(255, 255, 255, 0.4);
+  transition: background-color 0.2s ease;
+
+}
+
+.button-base:hover {
+  background-color: #333366 !important;
+  box-shadow: 0 3px 0px 0px #333366 !important;
+  transform: translateY(3px) !important;
+  cursor: pointer;
+}
+
+.button-base:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.button-aprender {
+  background-color: #22ffc8ff;
+  color: #333;
+ 
+}
+
+.button-aprender:hover{
+  color: #fff;
+}
+
+.button-praticar {
+  background-color: #ff0040ff;
+}

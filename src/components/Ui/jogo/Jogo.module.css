@@ -1,0 +1,11 @@
+.jogo-da-memoria__conteudo {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: .5rem;
+}
+
+.cartas {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}

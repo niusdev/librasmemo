@@ -1,0 +1,272 @@
+@import url("https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Quicksand:wght@400;700&display=swap");
+:root {
+  --color-primary-vibrant: #3366ff;
+  --color-secondary-vibrant: #ff5733;
+  --color-card-back: #ffcc00;
+  --color-shadow-base: #0e070bff;
+  --color-text-light: #ffffff;
+  --color-text-dark: #1a1a1a;
+
+  font-family: "Quicksand", "Inter", sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+  color-scheme: light dark;
+  color: var(--color-text-light);
+
+  background-color: #ff0040ff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+}
+
+body,
+html {
+  overflow: hidden;
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+
+a:hover {
+  color: #535bf2;
+}
+
+.carousel-container {
+  max-width: 800px;
+  margin: 2rem auto;
+  width: 90%;
+}
+
+.carousel-container img.carousel-image {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.carousel-container .legend {
+  background: rgba(0, 0, 0, 0.5);
+  color: #fff;
+  padding: 8px 15px;
+  font-size: 1em;
+  border-radius: 0 0 8px 8px;
+  width: 100%;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  margin: 0;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .carousel-container {
+    max-width: 95%;
+  }
+}
+
+@media (max-width: 480px) {
+  .carousel-container {
+    max-width: 100%;
+    margin: 1rem auto;
+  }
+  .carousel-container .legend {
+    font-size: 0.8em;
+    padding: 5px 10px;
+  }
+}
+
+.button,
+.btn-voltar-menu {
+  border-radius: 12px;
+  border: none;
+  padding: 0.8em 1.5em;
+  font-size: 1.1em;
+  font-weight: 700;
+  font-family: "Quicksand", sans-serif;
+  background-color: var(--color-primary-vibrant);
+  color: var(--color-text-light);
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: 0 4px 0px 0px #1e459f;
+  transform: translateY(0);
+}
+
+.button:hover,
+.btn-voltar-menu:hover {
+  background-color: #558bff;
+  box-shadow: 0 2px 0px 0px #1e459f;
+  transform: translateY(2px);
+}
+
+.button:active,
+.btn-voltar-menu:active {
+  transform: translateY(4px);
+  box-shadow: none;
+}
+
+.button:focus,
+.button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+.btn-voltar-menu {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  z-index: 20;
+  font-size: 0.9em;
+  padding: 0.5em 1em;
+}
+
+.carta {
+  max-width: 100%;
+  aspect-ratio: 3/4;
+  perspective: 1000px;
+
+  appearance: none;
+  border: none;
+  padding: 0;
+  background-color: transparent;
+  cursor: pointer;
+
+  border-radius: 12px;
+  box-shadow: 0 6px 0px 0px #3f51b5;
+  transition: transform 0.2s, box-shadow 0.2s;
+  transform: translateY(0);
+}
+
+.carta:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow: 0 5px 0px 0px #fbc02d;
+}
+
+.carta:focus,
+.carta:focus-visible {
+  outline: 0.25rem auto -webkit-focus-ring-color;
+  outline-offset: 0.25rem;
+  border-radius: 0.5rem;
+}
+
+.carta__conteudo {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+}
+
+.carta img,
+video {
+  max-width: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.carta__letra-wrapper {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.carta__letra {
+  font-size: 8rem;
+  font-weight: 900;
+  color: #e91e63;
+  text-shadow: 3px 3px 0px #9c27b0, 5px 5px 0px rgba(0, 0, 0, 0.1);
+  line-height: 1;
+  font-family: Quicksand;
+}
+
+.carta--virada .carta__conteudo {
+  transform: rotateY(180deg);
+}
+
+.carta--encontrada {
+  animation: animar-encontrada 0.5s 0.8s forwards;
+}
+
+.carta__frente,
+.carta__costas {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+.carta__frente {
+  background-size: 100%;
+  background-position: center;
+  background-color: #ff9800;
+  border: 4px solid #fbc02d;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.carta__costas {
+  background-color: #ffffff;
+  transform: rotateY(180deg);
+}
+
+.resultado {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background-color: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(10px);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.5s ease;
+  transition-delay: 1s;
+}
+
+.resultado__box {
+  padding: 1rem 2rem;
+  text-align: center;
+  background-color: #333;
+  border-radius: 1rem;
+}
+
+.resultado--aberto {
+  opacity: 1;
+  visibility: visible;
+}
+
+@keyframes animar-encontrada {
+  0% {
+    transform: scale(1) rotate(0);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.3) rotate(5deg);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1) rotate(0);
+    opacity: 0.5;
+  }
+}

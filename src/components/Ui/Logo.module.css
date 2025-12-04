@@ -1,0 +1,16 @@
+.logotipo {
+  color: #ffffff;
+  font-family: "Luckiest Guy", cursive;
+  font-size: 6vw;;
+  font-weight: bold;
+  text-align: center;
+  text-shadow: 0 0 0.1em #ff69b4, 
+    -0.06em -0.06em 0 #1a1a33, 
+    0.06em -0.06em 0 #1a1a33,
+    -0.06em 0.06em 0 #1a1a33, 
+    0.06em 0.06em 0 #1a1a33, 
+    0.05em 0.05em 0 #333366, 
+    0.07em 0.07em 0 #333366,
+    0.1em 0.1em 0 #333366, 
+    0.12em 0.12em 0 #333366;
+}
